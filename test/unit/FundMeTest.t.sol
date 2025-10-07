@@ -203,7 +203,6 @@ contract FundMeTest is Test {
 
 // reading or storing a storage variable cort way more gas than reading or storing a memory variable
 
-
 // Makefile
 // Foundry FundMe (video 24)
 
